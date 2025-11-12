@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barrita de piña</title>
+    
+    <style>
+        body {
+            /* Usamos una fuente más moderna y limpia */
+            font-family: Arial, sans-serif;
+            
+            /* Fondo azul muy claro para toda la página */
+            background-color: #f0f8ff; 
+            
+            /* Esto ayuda a centrar la tarjeta vertical y horizontalmente */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Ocupa al menos toda la altura de la pantalla */
+            margin: 0;
+        }
+
+        /* Creamos una "tarjeta" para el producto */
+        .tarjeta-producto {
+            background-color: #ffffff; /* Fondo blanco para la tarjeta */
+            border-radius: 10px; /* Esquinas redondeadas */
+            
+            /* Sombra suave para que parezca "flotar" */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+            
+            padding: 25px; /* Espacio interno */
+            width: 300px; /* Ancho fijo de la tarjeta */
+            text-align: center; /* Centra todo el contenido */
+            
+            /* Un borde sutil de color azul */
+            border: 1px solid #b3d9ff; 
+        }
+
+        h1 {
+            /* Título en azul oscuro */
+            color: #0056b3; 
+            margin-top: 0; /* Quita el espacio extra de arriba */
+        }
+
+        p {
+            color: #555; /* Color de texto gris oscuro, fácil de leer */
+            font-size: 1.1em; /* Tamaño de letra un poco más grande */
+        }
+
+        /* Le damos un estilo especial al precio */
+        .precio {
+            font-size: 1.6em; /* Mucho más grande */
+            font-weight: bold; /* En negritas */
+            color: #007bff; /* Un azul más brillante */
+            margin: 15px 0; /* Espacio arriba y abajo */
+        }
+
+        img {
+            /* La imagen ocupa todo el ancho de la tarjeta */
+            max-width: 100%; 
+            height: auto; /* Mantiene la proporción */
+            border-radius: 5px; /* Esquinas redondeadas para la imagen */
+        }
+    </style>
+    </head>
+<body>
+
+    <div class="tarjeta-producto">
+    
+        <h1>Barritas de piña</h1>
+        
+        <p>Galleta sabor de piña.</p>
+        
+        <p class="precio">Precio $5</p>
+        
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxIQEBUTEREWFRUTGRUSEhYVFxgSFxIQFRUXFhcZFRcYHCogGBolGxYXITEhJykrLi4uFyAzODMsNygtLisBCgoKDg0OGxAQGjAlICIyLTEtLS8tLi0vLzAtNy0tKzAtLS0vLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tL//AABEIAOEA4QMBEQACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAABQYCAwQBB//EAEMQAAEDAgMEBwUECAQHAAAAAAEAAgMEEQUSIRMiMVEGFDJBYXHRU4GRkrEjQqHhBxUzUmNywfAkNENiVIKisrPS8f/EABsBAQACAwEBAAAAAAAAAAAAAAAEBQECAwYH/8QAOhEBAAEDAQUFBQYFBAMAAAAAAAECAxEEBRIhMVETQWFxsSIygZHRBhQzocHwQkNS4fEVJDRiFiMl/9oADAMBAAIRAxEAPwD7igICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIIbGMVfC8NaGm4vrcn4DgqDam1bmlu7lERPDKZp9PTcpzMvKXH2kkPYRbiRvDx04/Va6Tb9u5iLtOJ8OMfUu6OqnlKRbXxH/UZ8wCtY2hpZ/mU/OEabdUdzx+IwtBJmjAGpJe0ADxN1vTrNPVOIuUzPnDWqJpjM8IYxYrTuF2zxEcxI0j8Cu+/T1a01RVGaeMPRicF8u2jvxtnbe3ldZzwz3GYzhm2viPCVh/5m+qxNURzlmOPJ712P2jPmHqsb9PVndnodcj9oz5h6rO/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">
+
+    </div>
+
+</body>
+</html>
